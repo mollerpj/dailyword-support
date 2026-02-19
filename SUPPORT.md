@@ -16,7 +16,7 @@ We typically respond within 24-48 hours.
 Stories 1-2 are free. To unlock all stories (including stories 3-10), tap any locked story card and purchase the "Unlock Stories" in-app purchase. Stories 11-20 are coming soon and will be available to unlocked users.
 
 ### How does the daily word work?
-Each day you get one new word (in your chosen language: Italian, Spanish, French, or German) with an example sentence. You can:
+Each day you get one new word (in your chosen language: Italian or Spanish) with an example sentence. You can:
 - Listen to the pronunciation
 - Practice speaking the word
 - Test your recall by typing the English translation
@@ -48,8 +48,8 @@ Please email us (see **Getting Help** above) with:
 
 - **Version:** 1.2.0
 - **Platform:** iOS
-- **Languages:** Italian, Spanish, French, German
+- **Languages:** Italian, Spanish
 
 ---
 
-*Daily Word: Learn Italian, Spanish, French & German — one word at a time.*
+*Daily Word: Learn Italian & Spanish — one word at a time.*

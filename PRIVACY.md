@@ -44,4 +44,4 @@ For privacy-related questions or requests:
 
 ---
 
-*Daily Word: Learn Italian, Spanish, French & German — one word at a time.*
+*Daily Word: Learn Italian & Spanish — one word at a time.*
