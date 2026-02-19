@@ -1,8 +1,8 @@
-# Privacy Policy for Daily Word - Italian
+# Privacy Policy for Daily Word
 
 **Last updated:** February 2025
 
-**Daily Word - Italian** ("the app") is provided by **Games We Do**. This policy describes how we handle information in the app.
+**Daily Word** ("the app") is provided by **Games We Do**. This policy describes how we handle information in the app.
 
 ## Data stored on your device
 
@@ -44,4 +44,4 @@ For privacy-related questions or requests:
 
 ---
 
-*Daily Word - Italian: Learn Italian, one word at a time.*
+*Daily Word: Learn Italian, Spanish, French & German — one word at a time.*
