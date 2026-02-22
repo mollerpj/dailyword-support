@@ -6,7 +6,7 @@ Thank you for using **Daily Word**! This page provides support information and a
 
 If you have questions, feedback, or need assistance:
 
-- **Email:** [Your support email address]
+- **Email:** pjm@webmep.com
 
 We typically respond within 24-48 hours.
 
