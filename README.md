@@ -1,5 +1,13 @@
-# Daily Word — Support
+# Games We Do — Support
 
-This repository hosts the public support page for **Daily Word** (Italian & Spanish).
+Public support and privacy pages for Games We Do apps.
 
-👉 **[View support information (SUPPORT.md)](./SUPPORT.md)**
+## Daily Word
+
+- [Support](./SUPPORT.md)
+- [Privacy Policy](./PRIVACY.md)
+
+## Streg
+
+- [Support](./SUPPORT-streg.md)
+- [Privacy Policy](./PRIVACY-streg.md)
